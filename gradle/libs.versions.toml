@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.5.0"
-compose = "1.12.2"
+compose = "1.13.0"
 
 [libraries]
 compose-resources = {module = "org.jetbrains.compose.components:components-resources", version.ref = "compose" }
